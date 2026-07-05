@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Srish V | Software Engineer Portfolio & Interactive 3D Experience</title>
+    <meta name="description" content="Portfolio of Srish V, an Information Technology student and aspiring software engineer specializing in Java, Python, SQL, and React. Experience the interactive 3D campus simulator.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Canvas Background -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div id="custom-cursor"></div>
+    <div id="custom-cursor-blur"></div>
+
+    <!-- Header / Navigation -->
+    <header id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="nav-logo">SRISH<span>.V</span></a>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active" id="link-hero">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+                    <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+                    <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+                    <li><a href="#certificates" class="nav-link" id="link-certificates">Certificates</a></li>
+                    <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="mailto:srishv07@gmail.com" class="btn btn-outline" id="nav-cta-email">
+                    <i class="fa-regular fa-envelope"></i> Let's Talk
+                </a>
+                <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section-hero">
+            <div class="hero-content">
+                <div class="badge" id="hero-badge">Available for Internships & Projects</div>
+                <h1 id="hero-title">Crafting Digital <br><span class="gradient-text">Experiences</span> & Code</h1>
+                <p id="hero-description">I am a passionate 3rd-year Information Technology student aspiring to build innovative, efficient, and user-centric software solutions. Specialized in Object-Oriented programming, React frontends, and backend databases.</p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary" id="hero-btn-primary">
+                        <span>Explore Projects</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#about" class="btn btn-secondary" id="hero-btn-secondary">
+                        <span>About Me</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Fallback 3D Geometric UI card if canvas is slow -->
+                <div class="hero-3d-card" id="hero-interactive-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-glow"></div>
+                            <div class="card-header-icon"><i class="fa-solid fa-cube"></i></div>
+                            <h3>Interactive Portal</h3>
+                            <p>Move your mouse around to bend space, drag to rotate particles.</p>
+                            <div class="tech-tags">
+                                <span>Three.js</span>
+                                <span>WebGL</span>
+                                <span>CSS 3D</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" id="hero-scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse-icon">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Get To Know Me</span>
+                    <h2>About Me</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info-card tilt-card" id="about-profile-card">
+                        <div class="card-content">
+                            <i class="fa-solid fa-graduation-cap card-icon"></i>
+                            <h3>Education Journey</h3>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2023 - Present</div>
+                                    <h4>B.Tech - Information Technology</h4>
+                                    <p class="timeline-inst">SNS College of Engineering</p>
+                                    <div class="timeline-badge">CGPA: 6.86 / 10</div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">Passed in 2023</div>
+                                    <h4>Higher Secondary School (XII)</h4>
+                                    <p class="timeline-inst">Velankanni Matric Hr Sec School</p>
+                                    <div class="timeline-badge">Percentage: 65%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-text-content">
+                        <h3>Passionate IT Student & Developer</h3>
+                        <p>I am currently pursuing my B.Tech in Information Technology, focusing on building solid foundations in object-oriented paradigms, algorithms, and database systems. I thrive on translating complex logical problems into structured, maintainable code.</p>
+                        <p>My continuous learning mindset drives me to build hands-on projects, enabling a deeper real-world understanding of modern tech stacks like Python, React, Java, and SQL databases.</p>
+                        
+                        <div class="languages-box">
+                            <h4>Languages</h4>
+                            <div class="lang-grid">
+                                <div class="lang-card" id="lang-english">
+                                    <span class="lang-name">English</span>
+                                    <div class="dots-container" aria-label="English proficiency 4 out of 5">
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot"></span>
+                                    </div>
+                                </div>
+                                <div class="lang-card" id="lang-tamil">
+                                    <span class="lang-name">Tamil</span>
+                                    <div class="dots-container" aria-label="Tamil proficiency 5 out of 5">
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                        <span class="dot active"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding alternate-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">My Arsenal</span>
+                    <h2>Technical Skills</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skills-category">
+                        <h3>Programming Languages & Libraries</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card tilt-card" id="skill-java">
+                                <i class="fa-brands fa-java skill-icon" style="color: #f89820;"></i>
+                                <span class="skill-name">Java</span>
+                                <p class="skill-desc">OOP principles, logic building, backend architecture</p>
+                            </div>
+                            <div class="skill-card tilt-card" id="skill-python">
+                                <i class="fa-brands fa-python skill-icon" style="color: #3776ab;"></i>
+                                <span class="skill-name">Python</span>
+                                <p class="skill-desc">Automation, scripting, data manipulation</p>
+                            </div>
+                            <div class="skill-card tilt-card" id="skill-sql">
+                                <i class="fa-solid fa-database skill-icon" style="color: #00f2fe;"></i>
+                                <span class="skill-name">SQL</span>
+                                <p class="skill-desc">Relational databases, queries, schema design</p>
+                            </div>
+                            <div class="skill-card tilt-card" id="skill-react">
+                                <i class="fa-brands fa-react skill-icon" style="color: #61dafb;"></i>
+                                <span class="skill-name">React</span>
+                                <p class="skill-desc">Dynamic web pages, components, state management</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3>Tools & Platforms</h3>
+                        <div class="skills-grid tools-grid">
+                            <div class="skill-card tool-card tilt-card" id="tool-vscode">
+                                <i class="fa-solid fa-code skill-icon" style="color: #007acc;"></i>
+                                <span class="skill-name">VS Code</span>
+                            </div>
+                            <div class="skill-card tool-card tilt-card" id="tool-postman">
+                                <i class="fa-solid fa-circle-play skill-icon" style="color: #ff6c37;"></i>
+                                <span class="skill-name">Postman</span>
+                            </div>
+                            <div class="skill-card tool-card tilt-card" id="tool-git">
+                                <i class="fa-brands fa-git-alt skill-icon" style="color: #f05032;"></i>
+                                <span class="skill-name">Git & GitHub</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Creative Work</span>
+                    <h2>Featured Project</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="project-featured-grid">
+                    <!-- Project Details Card -->
+                    <div class="project-detail-card">
+                        <div class="project-tag">Interactive Simulation Game</div>
+                        <h3>College Hallora</h3>
+                        <p class="subtitle-desc">"Capture the fun, struggles, and memories of college life"</p>
+                        
+                        <p class="project-description">
+                            <strong>College Hallora</strong> is a choice-driven, student simulation game that guides players through the daily life of a campus student. Balancing classes, social interactions, exam preparation, and random campus events, the game mirrors real-world student decision-making under constraints.
+                        </p>
+
+                        <div class="project-highlights">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-sliders"></i>
+                                <span>Resource Balancing: GPA, Social Life, Energy</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-dice"></i>
+                                <span>Dynamic Event Engine</span>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-route"></i>
+                                <span>Branching Decision Paths</span>
+                            </div>
+                        </div>
+
+                        <div class="tech-pill-list">
+                            <span class="tech-pill">Logic Design</span>
+                            <span class="tech-pill">State Control</span>
+                            <span class="tech-pill">Interactive UI</span>
+                            <span class="tech-pill">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- 3D Arcade Cabinet Simulator Interface -->
+                    <div class="arcade-cabinet-container" id="arcade-cabinet">
+                        <div class="arcade-header">
+                            <div class="arcade-lights">
+                                <span class="light red"></span>
+                                <span class="light yellow"></span>
+                                <span class="light green"></span>
+                            </div>
+                            <div class="arcade-title">HALLORA ENGINE v1.0</div>
+                        </div>
+                        
+                        <div class="arcade-screen-border">
+                            <div class="arcade-screen" id="game-screen">
+                                <!-- Initial Screen -->
+                                <div class="game-view" id="game-view-start">
+                                    <div class="game-logo-art">
+                                        <i class="fa-solid fa-graduation-cap large-game-icon"></i>
+                                    </div>
+                                    <h4 class="game-title">COLLEGE HALLORA</h4>
+                                    <p class="game-tagline">Press Start to Live College Life</p>
+                                    <button class="btn btn-primary game-btn-start" id="game-start-btn">
+                                        <span>START SIMULATION</span>
+                                    </button>
+                                </div>
+
+                                <!-- Playing Screen -->
+                                <div class="game-view hidden" id="game-view-play">
+                                    <div class="game-hud">
+                                        <div class="hud-item">
+                                            <span>GPA:</span>
+                                            <span class="hud-val" id="hud-gpa">4.00</span>
+                                        </div>
+                                        <div class="hud-item">
+                                            <span>Social:</span>
+                                            <span class="hud-val" id="hud-social">50%</span>
+                                        </div>
+                                        <div class="hud-item">
+                                            <span>Energy:</span>
+                                            <span class="hud-val" id="hud-energy">100%</span>
+                                        </div>
+                                        <div class="hud-item">
+                                            <span>Day:</span>
+                                            <span class="hud-val" id="hud-day">1/5</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="game-main-content">
+                                        <p class="game-event-text" id="game-text">It is Day 1 of the semester. What will you do today?</p>
+                                    </div>
+
+                                    <div class="game-choices-grid" id="game-choices">
+                                        <!-- Dynamically generated buttons -->
+                                    </div>
+                                </div>
+
+                                <!-- Game Over / Result Screen -->
+                                <div class="game-view hidden" id="game-view-over">
+                                    <h4 id="game-result-title">Graduation Day!</h4>
+                                    <div class="game-result-stats">
+                                        <div class="result-stat-row">
+                                            <span>Final CGPA:</span>
+                                            <strong id="res-gpa">0.00</strong>
+                                        </div>
+                                        <div class="result-stat-row">
+                                            <span>Social Network:</span>
+                                            <strong id="res-social">0%</strong>
+                                        </div>
+                                        <div class="result-stat-row">
+                                            <span>Final Status:</span>
+                                            <strong id="res-status">Graduated</strong>
+                                        </div>
+                                    </div>
+                                    <p class="game-feedback" id="game-feedback-text">Good job!</p>
+                                    <button class="btn btn-secondary game-btn-start" id="game-reset-btn">
+                                        <span>RESTART SYSTEM</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Arcade Joystick and Button Controls -->
+                        <div class="arcade-controls">
+                            <div class="joystick-wrapper">
+                                <div class="joystick" id="arcade-joystick">
+                                    <div class="joystick-knob"></div>
+                                </div>
+                            </div>
+                            <div class="arcade-buttons">
+                                <button class="btn-arc arc-red" id="btn-arc-a" aria-label="Action Button A">A</button>
+                                <button class="btn-arc arc-blue" id="btn-arc-b" aria-label="Action Button B">B</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section-padding alternate-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Qualifications</span>
+                    <h2>Certificates & Accreditation</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="certificates-grid">
+                    <div class="cert-card tilt-card" id="cert-oracle">
+                        <div class="cert-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h3>Oracle Certified Foundations Associate</h3>
+                        <p class="cert-vendor">Oracle University</p>
+                        <span class="cert-verify-tag">Credential Verified</span>
+                    </div>
+
+                    <div class="cert-card tilt-card" id="cert-nasscom">
+                        <div class="cert-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3>Nasscom - Digital Edge 101</h3>
+                        <p class="cert-vendor">Nasscom Prime</p>
+                        <span class="cert-verify-tag">Credential Verified</span>
+                    </div>
+
+                    <div class="cert-card tilt-card" id="cert-ibm">
+                        <div class="cert-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <i class="fa-brands fa-ibm"></i>
+                        </div>
+                        <h3>IBM - Introduction to Cloud Computing</h3>
+                        <p class="cert-vendor">IBM developerWorks / Coursera</p>
+                        <span class="cert-verify-tag">Credential Verified</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2>Contact Me</h2>
+                    <div class="heading-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-sidebar">
+                        <h3>Connect With Me</h3>
+                        <p>Feel free to reach out for internship opportunities, collaborations, or simply to say hello!</p>
+                        
+                        <div class="contact-links-list">
+                            <a href="mailto:srishv07@gmail.com" class="contact-link-item" id="contact-email-link">
+                                <div class="icon-circle"><i class="fa-regular fa-envelope"></i></div>
+                                <div class="link-text">
+                                    <span>Email Me</span>
+                                    <strong>srishv07@gmail.com</strong>
+                                </div>
+                            </a>
+                            <a href="tel:+918072351372" class="contact-link-item" id="contact-phone-link">
+                                <div class="icon-circle"><i class="fa-solid fa-phone"></i></div>
+                                <div class="link-text">
+                                    <span>Call Me</span>
+                                    <strong>+91 8072351372</strong>
+                                </div>
+                            </a>
+                            <a href="https://linkedin.com/in/srish-v" target="_blank" rel="noopener noreferrer" class="contact-link-item" id="contact-linkedin-link">
+                                <div class="icon-circle"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <div class="link-text">
+                                    <span>LinkedIn</span>
+                                    <strong>linkedin.com/in/srish-v</strong>
+                                </div>
+                            </a>
+                            <div class="contact-link-item">
+                                <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="link-text">
+                                    <span>Location</span>
+                                    <strong>Krishnagiri, Tamil Nadu</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Card -->
+                    <div class="contact-form-card" id="contact-card">
+                        <form id="contact-form" action="#" method="POST">
+                            <div class="form-group">
+                                <input type="text" id="contact-name" name="name" required placeholder=" ">
+                                <label for="contact-name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="contact-email" name="email" required placeholder=" ">
+                                <label for="contact-email">Your Email</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="contact-message" name="message" required placeholder=" " rows="5"></textarea>
+                                <label for="contact-message">Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="btn-submit-form">
+                                <span>SEND MESSAGE</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Srish V. All Rights Reserved. Designed with interactive 3D aesthetics.</p>
+            <div class="footer-socials">
+                <a href="https://linkedin.com/in/srish-v" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:srishv07@gmail.com" aria-label="Send Email"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js Library CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
